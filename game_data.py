@@ -1,0 +1,11 @@
+data=[{'Name': 'Mohamed Salah', 'Place of birth': 'Egypt' , 'Team': 'Liverpool FC', 'followers':66},
+      {'Name': 'Erling Haaland', 'Place of birth': 'Norway' , 'Team': 'Manchester City', 'followers':38},
+      {'Name': 'Kevin De Bruyne', 'Place of birth': 'Belgium' , 'Team': 'Manchester City', 'followers':26},
+      {'Name': 'Gabriel Jesus', 'Place of birth': 'Brazil' , 'Team': 'Arsenal FC', 'followers':22},
+      {'Name': 'Richarlison', 'Place of birth': 'Brazil' , 'Team': 'Tottenham Hotspur', 'followers':21},
+      {'Name': 'Karim Benzema', 'Place of birth': 'France' , 'Team': 'Real Madrid', 'followers':75},
+      {'Name': 'Vinicious Junior', 'Place of birth': 'Brazil' , 'Team': 'Real Madrid', 'followers':54},
+      {'Name': 'Sergio Ramos', 'Place of birth': 'Spain' , 'Team': 'Real Madrid', 'followers':67},
+      {'Name': 'Luis Suarez', 'Place of birth': 'Uruguay' , 'Team': 'Barcelona', 'followers':68},
+      {'Name': 'Marcelo Viera', 'Place of birth': 'France' , 'Team': 'Real Madrid', 'followers':69},
+    ]
